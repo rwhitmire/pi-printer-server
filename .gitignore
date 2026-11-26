@@ -1,0 +1,11 @@
+# OS images and checksums (large, and prepared images contain password hashes)
+*.img
+*.img.xz
+*.img.xz.sha256
+*.zip
+
+__pycache__/
+*.pyc
+
+# Logs copied back from the Pi
+*.log
